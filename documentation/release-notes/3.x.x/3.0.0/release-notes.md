@@ -1,4 +1,4 @@
-Configuration panel 3.0.0 is the configuration panel for NL Portal 4.0. Upgrading? See
+Configuration panel 3.0.0 is the configuration panel for [NL Portal 4.0](https://github.com/nl-portal/nl-portal/blob/release/4.x/documentation/release-notes/4.0.0/release-notes.md). Upgrading? See
 [Migration](migration.md).
 
 ## New features
@@ -90,6 +90,11 @@ Configuration panel 3.0.0 is the configuration panel for NL Portal 4.0. Upgradin
   Notify authenticates to NL Portal's actuator with a service token. People, panel admins included, can't call NL
   Portal's refresh or restart themselves.
 
+- **Security headers**\
+  The frontend sends `Content-Security-Policy`, `X-Frame-Options`, `Strict-Transport-Security`,
+  `X-Content-Type-Options` and `Referrer-Policy`. The policy allows connections to the origins of `OIDC_URL` and
+  `CONFIG_PANEL_REST_API_URL` only.
+
 - **Encryption endpoints disabled**\
   Spring Cloud Config's `/encrypt`, `/decrypt` and `/key` endpoints are disabled.
 
@@ -109,7 +114,9 @@ Configuration panel 3.0.0 is the configuration panel for NL Portal 4.0. Upgradin
 - `ghcr.io/nl-portal/configuration-panel-backend:3.0.0`
 - `ghcr.io/nl-portal/configuration-panel-frontend:3.0.0`
 
-Releases are also tagged `3.0` and `3`; pin one of those. `latest` is the newest snapshot from `main`, not a release.
+Releases are also tagged `3.0` and `3`; pin one of those. For Helm, use the
+[`nl-portal-configpanel-backend` and `nl-portal-configpanel-frontend` charts](https://github.com/nl-portal/helm-charts)
+4.0.0. `latest` is the newest snapshot from `main`, not a release.
 Images are signed with cosign:
 
 ```shell
