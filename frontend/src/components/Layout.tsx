@@ -21,7 +21,8 @@ import { ResponsiveContent } from "@gemeente-denhaag/responsive-content";
 import Header from "./Header";
 import { ConfigPanelPaths } from "../constants/paths.ts";
 import styles from "./Layout.module.scss";
-import { ToastContainer } from "react-toastify";
+import { ToastContainer } from "react-toastify/unstyled";
+import "react-toastify/ReactToastify.css";
 
 interface LayoutComponentProps {
   paths: ConfigPanelPaths;

@@ -23,7 +23,7 @@ upgrade the panel first with encryption off, and turn encryption on in both apps
    whitelist, for example, hides every document in NL Portal 4.0 just as it did in 3.x.
 
 4. **Upgrade NL Portal**\
-   Upgrade your NL Portal instances to 4.0. Refer to the NL Portal 4.0 release notes.
+   Upgrade your NL Portal instances to 4.0. Refer to the [NL Portal 4.0 release notes](https://github.com/nl-portal/nl-portal/blob/release/4.x/documentation/release-notes/4.0.0/release-notes.md).
 
 5. **Turn on encryption**\
    Once every connected NL Portal instance runs 4.0: first in NL Portal, then set `CONFIG_ENCRYPTION_KEY` (the same
